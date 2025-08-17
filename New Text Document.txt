@@ -1,0 +1,25 @@
+PS C:\Users\VICTUS> mkdir work
+
+
+    Directory: C:\Users\VICTUS
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----         8/17/2025   2:41 PM                work
+
+
+PS C:\Users\VICTUS> cd work
+PS C:\Users\VICTUS\work> mkdir dayy4
+
+
+    Directory: C:\Users\VICTUS\work
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----         8/17/2025   2:42 PM                dayy4
+
+
+PS C:\Users\VICTUS\work> cd dayy4
+PS C:\Users\VICTUS\work\dayy4>
